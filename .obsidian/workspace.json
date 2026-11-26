@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Part IB/Programming in C and C++/Supervision Notes.md",
+                "file": "Part IB/Economics, Law and Ethics/2 Economics of Information Goods.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Supervision Notes"
+              "title": "2 Economics of Information Goods"
             }
           }
         ]
@@ -188,6 +188,8 @@
   },
   "active": "12d3f716eb70541e",
   "lastOpenFiles": [
+    "Part IB/Programming in C and C++/Supervision Notes.md",
+    "Part IB/Economics, Law and Ethics/2 Economics of Information Goods.md",
     "Part IA/Machine Learning and Real-world Data/2 Naive Bayes Classifier.md",
     "Part IA/Machine Learning and Real-world Data/1 Sentiment Classification.md",
     "Part IA/Machine Learning and Real-world Data/Supervision Notes.md",
@@ -209,7 +211,6 @@
     "Part IB/Data Science/13 Hypothesis Testing.md",
     "Part IB/Introduction to Computer Architecture/13 Multicore Processors cont..md",
     "Part IB/Introduction to Computer Architecture/12 Multicore Processors.md",
-    "Part IB/Programming in C and C++/Supervision Notes.md",
     "Part IB/Economics, Law and Ethics/1 Classical Economics.md",
     "Part IB/Economics, Law and Ethics/Images/MarketSurplus.png",
     "Part IB/Economics, Law and Ethics/Images",
@@ -220,7 +221,6 @@
     "Part IB/Data Science/11 Bayesian Model Building.md",
     "Part IB/Introduction to Computer Architecture/10 Other instruction sets.md",
     "Part IA/Foundations of Computer Science/Lecture 5.md",
-    "Part IA/Algorithms 1/3 Divide and conquer.md",
     "Part IB/Introduction to Computer Architecture/Images/OperatingModes.png",
     "Part IB/Introduction to Computer Architecture/Images/Fully Associative Cache.png",
     "Part IB/Introduction to Computer Architecture/Images/Direct-mapped cache.png",
