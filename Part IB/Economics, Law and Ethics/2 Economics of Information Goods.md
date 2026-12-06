@@ -16,3 +16,7 @@
 
 #### Decoy effect
 - Offer a bad option to make another option stand out
+
+#### Wealth inequality
+- Market dominance leads to wealth inequality
+- Measured by Gini coefficient
