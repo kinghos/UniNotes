@@ -74,4 +74,6 @@ There is large overlap between the two
 - No need to register, but asserting copyright can make litigation easier
 - Authors lifetime + 70 years
 - Moral rights remain even if copyright sold
-- Fa
+
+#### Exceptions to copyright infringement
+- "Fair Use" vs "Fair Dealing"
