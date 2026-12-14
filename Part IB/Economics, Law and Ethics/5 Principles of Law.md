@@ -77,3 +77,10 @@ There is large overlap between the two
 
 #### Exceptions to copyright infringement
 - "Fair Use" vs "Fair Dealing"
+	- Fair use focuses on whether the use is transformative
+	- Fair dealing includes a narrow strict list of allowed purposes (e.g. criticism, parody, quotation)
+	- Text and data mining is limited in the UK for non-commercial research only
+- Copyright licenses
+	- Permissive software licenses (MIT, Apache 2.0) grants maximum freedom
+	- Copyleft/reciprocal (GNU GLP, AGPL) mandates that derivative works must be released under the same license terms
+	- Creative Commons for non-software content
