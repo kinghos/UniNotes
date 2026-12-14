@@ -65,3 +65,13 @@ There is large overlap between the two
 #### Trademarks
 - Marks capable of distinguishing your goods or services from others
 - Registering (®️, ™️) can make litigation easier
+- Registered trademark owners usually win domain name disputes
+- Can sue infringes, but have to show a misrepresentation that damages your business
+
+#### Copyright
+- Protected literary works
+- Is the main protection for the software you write
+- No need to register, but asserting copyright can make litigation easier
+- Authors lifetime + 70 years
+- Moral rights remain even if copyright sold
+- Fa
