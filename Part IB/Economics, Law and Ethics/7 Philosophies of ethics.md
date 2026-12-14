@@ -37,4 +37,13 @@
 #### Deontology
 - What is right and wrong depends on duties, principles or motives
 - Some actions are morally required/forbidden regardless of outcomes
-- Examples include Kantian ethics (universial principle of morality) and Rawls' Theory of Justice (make moral decisions from behind a "veil of ignorance")
+- Examples include Kantian ethics (universial principle of morality) and Rawls' Theory of Justice (make moral decisions from behind a "veil of ignorance", not knowing class, wealth, abilities etc. and maximise the welfare of the worst-off)
+- Can require following a rule even when doing so has obvious harmful consequences (e.g. telling the truth to someone wishing to harm another)
+
+#### Comparing philosophies
+- Consequentialist approach: weight the costs and benefits
+- Deontological approach: focus on the principles
+
+#### Coordinated vulnerability disclosure
+- Disclose vulnerabilities to those who can fix them first, and the public later
+- Set incentives to reporting vulnerabilities, such as bounties
