@@ -47,4 +47,21 @@ There is large overlap between the two
 
 #### Tort
 - A wrong which unfairly causes someone else to suffer loss or harm
-- Requires a duty of care
+- Requires a duty of care, a breach of that duty, and causation of loss
+- Types of harms covered include physical injury, and property damage
+	- This generally excludes pure economic loss - these must be claimed under contract
+- Cannot disclaim liability via contract terms to third parties who never signed your terms
+
+#### Patents
+- Mechanism to tackle the underprovision of R&D due to the externalities in research
+- Protects and invention that must be
+	- Novel (e.g. "prior art" such as existing papers, patents, code, invalidates the patent)
+	- Useful
+	- Non-obvious
+- Typically last 20 years
+- Software patents are in theory barred in Europe, but this is rarely true in practice
+- Since innovation in CS is so incremental (e.g. Linux built on hundreds of software libraries) its hard to patent
+
+#### Trademarks
+- Marks capable of distinguishing your goods or services from others
+- Registering (®️, ™️) can make litigation easier
