@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Part IB/Programming in C and C++/Supervision Notes.md",
+                "file": "Part IB/Economics, Law and Ethics/5 Principles of Law.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Supervision Notes"
+              "title": "5 Principles of Law"
             }
           }
         ]
@@ -186,10 +186,11 @@
       "obsidian-importer:Open Importer": false
     }
   },
-  "active": "55fffcc423b8f2b5",
+  "active": "12d3f716eb70541e",
   "lastOpenFiles": [
-    "Part IB/Economics, Law and Ethics/2 Economics of Information Goods.md",
     "Part IB/Programming in C and C++/Supervision Notes.md",
+    "Part IB/Economics, Law and Ethics/5 Principles of Law.md",
+    "Part IB/Economics, Law and Ethics/2 Economics of Information Goods.md",
     "Part IA/Machine Learning and Real-world Data/2 Naive Bayes Classifier.md",
     "Part IA/Machine Learning and Real-world Data/1 Sentiment Classification.md",
     "Part IA/Machine Learning and Real-world Data/Supervision Notes.md",
@@ -220,7 +221,6 @@
     "Part IB/Introduction to Computer Architecture/Images/FlynnsTaxonomy.png",
     "Part IB/Data Science/11 Bayesian Model Building.md",
     "Part IB/Introduction to Computer Architecture/10 Other instruction sets.md",
-    "Part IA/Foundations of Computer Science/Lecture 5.md",
     "Part IB/Introduction to Computer Architecture/Images/OperatingModes.png",
     "Part IB/Introduction to Computer Architecture/Images/Fully Associative Cache.png",
     "Part IB/Introduction to Computer Architecture/Images/Direct-mapped cache.png",
