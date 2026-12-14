@@ -24,4 +24,27 @@ There is large overlap between the two
 - Shops offering goods in a window is not the offer, the customer offering to buy goods is
 - Many laws require some contracts to be in writing
 
-#### C
+#### Limits on contracts
+- Consumer Rights Act 2015
+	- Extends previous legislation to software
+	- You are liable for any malware given
+	- Retailer has one chance to repair or replace, otherwise refund
+	- Can't enforce unfair contracts against retail customers
+	- Can't exclude liability for death or injury
+	- Establishes statutory rights for Digital Content
+	- Cloud/web apps are treated as a supply of services, standard shifts from absolute product quality to the standard of "reasonable care and skill"
+- Unfair Contract Terms Act 1977 regulates contract clauses that seek to limit, exclude, or shift liability for B2B transactions
+	- Terms cannot exclude/limit liability for death, injury, or fraud
+
+#### Globalisation, jurisdiction, and arbitration
+- It can be tiresome to sue across borders
+- Make clear whose law is to apply, and separately where cases should be heard.
+- A contract can specify binding dispute resolute by an arbitrator
+
+#### Costs
+- US system - each side pays its own costs regardless of who wins
+- UK system - loser pays the winner's costs. This means that it is uneconomic for most customers to sue you, but a dispute with a rich customer can be ruinous
+
+#### Tort
+- A wrong which unfairly causes someone else to suffer loss or harm
+- Requires a duty of care
