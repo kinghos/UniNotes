@@ -50,3 +50,11 @@
 - Deals with communications data
 - Permits equipment interference (under a warrant)
 - Permits bulk interception, acquisition, equipment interference, and connection of bulk personal datasets
+- Part III is to do with encryption:
+	- Requirement is to "put this material into an intelligible form"
+		- Can be applied to messages or to stored data
+		- You can supply the key instead
+		- If you claim to have lost or forgotten the key or password, prosecution must prove otherwise
+	- Keys can be demanded
+	- Specific "tipping off" provisions may apply
+- 

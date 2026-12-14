@@ -1,0 +1,9 @@
+- Metaphysics - what is reality?
+	- Nature, structure and origins of the universe
+	- e.g. can machines think, misinformation/disinformation, algorithmic decision making
+- Epistemology - what does it mean to know?
+	- What are our sources of knowledge? How do we acquire knowledge? What are its limitations?
+	- e.g. How can we know if machines can think? Can results be reproduced? Should hate speech be free or censored?
+- Political philosophy
+	- What is the nature of power and legitimacy?
+	- e.g. technology companies as political actors
