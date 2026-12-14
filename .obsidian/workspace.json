@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Part IB/Economics, Law and Ethics/7 Philosophies of ethics.md",
+                "file": "Part IB/Economics, Law and Ethics/8 Contemporary ethical issues.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "7 Philosophies of ethics"
+              "title": "8 Contemporary ethical issues"
             }
           }
         ]
@@ -186,9 +186,10 @@
       "obsidian-importer:Open Importer": false
     }
   },
-  "active": "12d3f716eb70541e",
+  "active": "55fffcc423b8f2b5",
   "lastOpenFiles": [
     "Part IB/Economics, Law and Ethics/6 UK Law and the Internet.md",
+    "Part IB/Economics, Law and Ethics/8 Contemporary ethical issues.md",
     "Part IB/Economics, Law and Ethics/7 Philosophies of ethics.md",
     "Part IB/Economics, Law and Ethics/5 Principles of Law.md",
     "Part IB/Programming in C and C++/Supervision Notes.md",
@@ -219,7 +220,6 @@
     "Part IB/Economics, Law and Ethics/Images",
     "Part IB/Economics, Law and Ethics",
     "Part IB/Data Science/12 The Empirical Distribution.md",
-    "Part IB/Introduction to Computer Architecture/11 Systems on Chip.md",
     "Part IB/Introduction to Computer Architecture/Images/FlynnsTaxonomy.png",
     "Part IB/Introduction to Computer Architecture/Images/OperatingModes.png",
     "Part IB/Introduction to Computer Architecture/Images/Fully Associative Cache.png",
