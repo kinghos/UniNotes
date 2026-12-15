@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Part IA/Foundations of Computer Science/Intro.md",
+                "file": "Part IA/Foundations of Computer Science/Lecture 9.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Intro"
+              "title": "Lecture 9"
             }
           }
         ]
@@ -185,6 +185,11 @@
   },
   "active": "e7f58fc214d52358",
   "lastOpenFiles": [
+    "Part IA/Foundations of Computer Science/Lecture 8.md",
+    "Part IA/Foundations of Computer Science/Lecture 10.md",
+    "Part IA/Foundations of Computer Science/Lecture 9.md",
+    "Part IA/Foundations of Computer Science/Lecture 11.md",
+    "Part IA/Foundations of Computer Science/Intro.md",
     "Part IB/Group Project/Briefing.md",
     "Part IB/Group Project",
     "Part IB/Further Graphics/1 Geometry Representations.md",
@@ -217,11 +222,6 @@
     "Part IB/Introduction to Computer Architecture/Images",
     "Part IB/Introduction to Computer Architecture/8 Memory hierarchies.md",
     "Part IB/Introduction to Computer Architecture/6 Processor Pipelines.md",
-    "Part IB/Introduction to Computer Architecture/7 More Processor Pipelines.md",
-    "Part IB/Introduction to Computer Architecture/5 Executable Processor Models.md",
-    "Part IB/Introduction to Computer Architecture/4 RISC.md",
-    "Part IB/Introduction to Computer Architecture/3 Eight Great Ideas.md",
-    "Part IB/Introduction to Computer Architecture/2 Digital Systems Design.md",
     "Part IB/Introduction to Computer Architecture",
     "Part IB/Economics, Law and Ethics/Images/MarketSurplus.png",
     "Part IB/Economics, Law and Ethics/Images/infofile.tex",
