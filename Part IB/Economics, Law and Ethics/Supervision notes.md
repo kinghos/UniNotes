@@ -1,3 +1,3 @@
-Utility monster - individual with considerable 
-Sadistic conclusion - kill everyone
-john rawls
+Utility monster gains lots of utility
+
+Sadistic conclusion - kill everyone with less utility than the median
