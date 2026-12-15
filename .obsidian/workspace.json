@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Lecture 9"
             }
+          },
+          {
+            "id": "b8a8cb82a256de8d",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -171,6 +184,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
       "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -183,7 +199,7 @@
       "obsidian-importer:Open Importer": false
     }
   },
-  "active": "e7f58fc214d52358",
+  "active": "b8a8cb82a256de8d",
   "lastOpenFiles": [
     "Part IA/Foundations of Computer Science/Lecture 8.md",
     "Part IA/Foundations of Computer Science/Lecture 10.md",
