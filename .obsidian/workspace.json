@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e6fbb89678c89880",
+        "id": "b480b924ff5bb074",
         "type": "tabs",
         "children": [
           {
-            "id": "3351f83595b53dd1",
+            "id": "e7f58fc214d52358",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Part IB/Economics, Law and Ethics/6 UK Law and the Internet.md",
+                "file": "Part IA/Foundations of Computer Science/Intro.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "6 UK Law and the Internet"
+              "title": "Intro"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Part IB/Data Science/12 The Empirical Distribution.md",
+                "file": "Part IA/Software and Security Engineering/6 AI in SSE.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +106,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for 6 AI in SSE"
             }
           },
           {
@@ -171,9 +171,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "pdf-plus:PDF++: Toggle auto-copy": false,
-      "pdf-plus:PDF++: Toggle auto-focus": false,
-      "pdf-plus:PDF++: Toggle auto-paste": false,
       "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -186,53 +183,54 @@
       "obsidian-importer:Open Importer": false
     }
   },
-  "active": "3351f83595b53dd1",
+  "active": "e7f58fc214d52358",
   "lastOpenFiles": [
-    "Part IB/Economics, Law and Ethics/7 Philosophies of ethics.md",
-    "Part IB/Economics, Law and Ethics/6 UK Law and the Internet.md",
-    "Part IB/Economics, Law and Ethics/8 Contemporary ethical issues.md",
-    "Part IB/Economics, Law and Ethics/Images/MarketSurplus.png",
-    "Part IB/Economics, Law and Ethics/Images/infofile.tex",
-    "Part IB/Economics, Law and Ethics/5 Principles of Law.md",
-    "Part IB/Programming in C and C++/Supervision Notes.md",
-    "Part IB/Economics, Law and Ethics/2 Economics of Information Goods.md",
-    "Part IA/Machine Learning and Real-world Data/2 Naive Bayes Classifier.md",
-    "Part IA/Machine Learning and Real-world Data/1 Sentiment Classification.md",
-    "Part IA/Machine Learning and Real-world Data/Supervision Notes.md",
     "Part IB/Group Project/Briefing.md",
-    "Part IB/Data Science/Supervision Notes.md",
     "Part IB/Group Project",
-    "Part IB/Introduction to Computer Architecture/16 Future Directions.md",
-    "Part IB/Introduction to Computer Architecture/15 GPUs cont..md",
-    "Part IB/Data Science/14 The problem of induction.md",
-    "Part IB/Introduction to Computer Architecture/14 GPUs.md",
-    "Part IB/Introduction to Computer Architecture/Images/GPUPipeline2.png",
-    "Part IB/Introduction to Computer Architecture/Images/GPUPipeline.png",
-    "Part IB/Introduction to Computer Architecture/Supervision Notes.md",
-    "Part IB/Concurrent and Distributed Systems/7 Isolation.md",
+    "Part IB/Further Graphics/1 Geometry Representations.md",
+    "Part IB/Further Graphics",
+    "Part IB/Concurrent and Distributed Systems/Supervision Notes.md",
     "Part IB/Concurrent and Distributed Systems/8 Durability and crash recovery.md",
     "Part IB/Concurrent and Distributed Systems/9 Introduction to distributed systems.md",
-    "Part IB/Concurrent and Distributed Systems/Supervision Notes.md",
+    "Part IB/Concurrent and Distributed Systems/7 Isolation.md",
+    "Part IB/Concurrent and Distributed Systems/4 Monitors.md",
     "Part IB/Concurrent and Distributed Systems/6 Concurrency without shared data.md",
-    "Part IB/Data Science/13 Hypothesis Testing.md",
-    "Part IB/Introduction to Computer Architecture/13 Multicore Processors cont..md",
-    "Part IB/Introduction to Computer Architecture/12 Multicore Processors.md",
-    "Part IB/Economics, Law and Ethics/1 Classical Economics.md",
+    "Part IB/Concurrent and Distributed Systems/5 Liveness and Priority Guarantees.md",
+    "Part IB/Concurrent and Distributed Systems/3 Mutual Exclusion.md",
+    "Part IB/Concurrent and Distributed Systems/2 Hardware and Operating System.md",
+    "Part IB/Concurrent and Distributed Systems/1 Introduction to Concurrency.md",
+    "Part IB/Concurrent and Distributed Systems",
+    "Part IB/Programming in C and C++/Supervision Notes.md",
+    "Part IB/Programming in C and C++/Unions.md",
+    "Part IB/Programming in C and C++/Structures.md",
+    "Part IB/Programming in C and C++/10 Introduction to C++.md",
+    "Part IB/Programming in C and C++/1 Introduction.md",
+    "Part IB/Programming in C and C++",
+    "Part IB/Introduction to Computer Architecture/Images/OperatingModes.png",
+    "Part IB/Introduction to Computer Architecture/Images/GPUPipeline.png",
+    "Part IB/Introduction to Computer Architecture/Images/GPUPipeline2.png",
+    "Part IB/Introduction to Computer Architecture/Images/Fully Associative Cache.png",
+    "Part IB/Introduction to Computer Architecture/Images/FlynnsTaxonomy.png",
+    "Part IB/Introduction to Computer Architecture/Images/Direct-mapped cache.png",
+    "Part IB/Introduction to Computer Architecture/9 OS Support.md",
+    "Part IB/Introduction to Computer Architecture/Supervision Notes.md",
+    "Part IB/Introduction to Computer Architecture/Images",
+    "Part IB/Introduction to Computer Architecture/8 Memory hierarchies.md",
+    "Part IB/Introduction to Computer Architecture/6 Processor Pipelines.md",
+    "Part IB/Introduction to Computer Architecture/7 More Processor Pipelines.md",
+    "Part IB/Introduction to Computer Architecture/5 Executable Processor Models.md",
+    "Part IB/Introduction to Computer Architecture/4 RISC.md",
+    "Part IB/Introduction to Computer Architecture/3 Eight Great Ideas.md",
+    "Part IB/Introduction to Computer Architecture/2 Digital Systems Design.md",
+    "Part IB/Introduction to Computer Architecture",
+    "Part IB/Economics, Law and Ethics/Images/MarketSurplus.png",
+    "Part IB/Economics, Law and Ethics/Images/infofile.tex",
     "Part IB/Economics, Law and Ethics/Images",
     "Part IB/Economics, Law and Ethics",
-    "Part IB/Introduction to Computer Architecture/Images/FlynnsTaxonomy.png",
-    "Part IB/Introduction to Computer Architecture/Images/OperatingModes.png",
-    "Part IB/Introduction to Computer Architecture/Images/Fully Associative Cache.png",
-    "Part IB/Introduction to Computer Architecture/Images/Direct-mapped cache.png",
-    "Part IB/Introduction to Computer Architecture/Images",
-    "Pasted Image 20261016112123_941.png",
-    "Pasted Image 20261016112129_165.png",
-    "Excalidraw",
+    "Part IB/Data Science",
     "Ink/Drawing/2026.10.16 - 11.18am.svg",
-    "Part IB/Data Science/exam1.pdf",
-    "Ink/Drawing",
-    "Ink",
-    "Part IB/Concurrent and Distributed Systems",
+    "Ink/Drawing/2026.10.14 - 11.26am.svg",
+    "Part IA/Algorithms 2/Images/Pasted image 20260608165833.png",
     "Untitled.canvas"
   ]
 }
