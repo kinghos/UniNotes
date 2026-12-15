@@ -1,4 +1,4 @@
-Sequential programs - searching, data processing
+x Sequential programs - searching, data processing
 Reactive programs - autonomous devices, resource allocation
 
 Producer -> Filter -> ... -> Filter -> Consumer
